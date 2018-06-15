@@ -1,15 +1,15 @@
 Тук е wiki-то, свързано с проекта
 
-[Главна идея](https://bitbucket.org/Luche/projectlibrary/wiki/Main%20idea)
+[Главна идея](https://github.com/lyubolp/Booky/wiki/Main-idea)
 
-[Архитектура](https://bitbucket.org/Luche/projectlibrary/wiki/Architecture)
+[Архитектура](https://github.com/lyubolp/Booky/wiki/Architecture)
 
-[Концепция по дизайна](https://bitbucket.org/Luche/projectlibrary/wiki/Concept)
+[Концепция по дизайна](https://github.com/lyubolp/Booky/wiki/Concept)
 
-[Списък със задачи](https://bitbucket.org/Luche/projectlibrary/wiki/To%20do%20list:)
+[Списък със задачи](https://github.com/lyubolp/Booky/wiki/To-do-list:)
 
-[Бъгове](https://bitbucket.org/Luche/projectlibrary/issues?status=new&status=open)
+[Бъгове](https://github.com/lyubolp/Booky/issues)
 
-[Функционалност по версии](https://bitbucket.org/Luche/projectlibrary/wiki/Feature%20list)
+[Функционалност по версии](https://github.com/lyubolp/Booky/wiki/Feature-list)
 
-[Marketing, Brading, Sales](https://bitbucket.org/Luche/projectlibrary/wiki/Marketing,%20Branding,%20Sales)
+[Marketing, Brading, Sales](https://github.com/lyubolp/Booky/wiki/Marketing,-Branding,-Sales)
