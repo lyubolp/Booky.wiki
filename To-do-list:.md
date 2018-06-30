@@ -8,6 +8,8 @@
 
 * Тестване на user-interface възможностите (дали ще може да изпълним концепцията по дизайна), проучване на възможностите за чертане на компоненти с код (Любо)
 
+* Лого, икони, банери (Любо)
+
 * Lookup entity, EntityManager, migration
 * Document properly using javadoc https://www.intertech.com/Blog/the-ultimate-guide-to-code-documentation-for-development-teams/
 
