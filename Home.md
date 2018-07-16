@@ -13,3 +13,5 @@
 [Функционалност по версии](https://github.com/lyubolp/Booky/wiki/Feature-list)
 
 [Marketing, Brading, Sales](https://github.com/lyubolp/Booky/wiki/Marketing,-Branding,-Sales)
+
+[Change log](https://github.com/lyubolp/Booky/wiki/Change-log)
