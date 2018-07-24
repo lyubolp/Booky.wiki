@@ -11,6 +11,7 @@
 * Lookup entity, EntityManager, migration
 * Document properly using javadoc https://www.intertech.com/Blog/the-ultimate-guide-to-code-documentation-for-development-teams/
 
+* Security  token за връзката между DB & App
 Завършени задачи за този цикъл (0.0 - pre-work prep):
 
 * User case study (проучване на евентуални user-case-ове с цел по-голямо разбиране на идеята) - направено бе потребителско проучване, за повече информация - [Wiki/Marketing, Branding & Sales] (https://bitbucket.org/Luche/projectlibrary/wiki/Marketing,%20Branding,%20Sales)
