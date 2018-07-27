@@ -6,7 +6,7 @@
 
 [Концепция по дизайна](https://github.com/lyubolp/Booky/wiki/Concept)
 
-[Списък със задачи](https://github.com/lyubolp/Booky/wiki/To-do-list:)
+[Списък със задачи](https://github.com/lyubolp/Booky/projects)
 
 [Бъгове](https://github.com/lyubolp/Booky/issues)
 
