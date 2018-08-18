@@ -1,6 +1,3 @@
-Queries (WIP):
-
-Pages:
 
 **Profile**
 * Get the users favorite books (cover, name, rating)
