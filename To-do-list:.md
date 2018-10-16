@@ -2,6 +2,7 @@
 
 * Въвеждане на данните от файла към база данни (Ванка)
 
+* Add generation of UUID for user identification in Android (see https://medium.com/@ssaurel/how-to-retrieve-an-unique-id-to-identify-android-devices-6f99fd5369eb)
 * Lookup entity, EntityManager, migration
 * Document properly using javadoc https://www.intertech.com/Blog/the-ultimate-guide-to-code-documentation-for-development-teams/
 
